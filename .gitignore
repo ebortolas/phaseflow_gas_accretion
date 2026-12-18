@@ -1,0 +1,5 @@
+# build products
+obj/
+phaseflow
+# simulation outputs (run the code outside the repository, or remove these lines)
+*.log

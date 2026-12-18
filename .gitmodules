@@ -1,0 +1,3 @@
+[submodule "Agama"]
+	path = Agama
+	url = https://github.com/GalacticDynamics-Oxford/Agama.git
